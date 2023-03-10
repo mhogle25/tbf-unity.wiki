@@ -1,4 +1,4 @@
-TargetedGameAction is an object that describes a generic game action with a variety of targets that can be performed both in combat and the overworld*.
+TargetedGameAction is an object that describes a generic game action with a variety of targets that can be performed both in combat and the overworld*. More fields will be added as development progresses.
 
 ## Fields
 * "message" - Type: String[]
