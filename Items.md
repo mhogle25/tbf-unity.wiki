@@ -1,4 +1,3 @@
-# Items
 An item is a Utility Entity that characters can utilize in battle and the overworld*.
 ## Fields
 Items are a type of Entity. Below are the fields of an Item, grouped hereditarily.
