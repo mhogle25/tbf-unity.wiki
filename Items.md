@@ -62,3 +62,5 @@ Items are a type of Entity. Below are the fields of an Item, grouped hereditaril
     }
 }
 ```
+
+*Starred terms are still in development
