@@ -3,7 +3,7 @@ TargetedGameAction is an object that describes a generic game action with a vari
 ## Fields
 * `"message"` - Type: String[]
   * The message that will be displayed when the action is run.
-* `"targetedGems"` - Type: TargetedGem[]
+* `"targetedGems"` - Type: [TargetedGem](https://github.com/mhogle25/turnbasedengine/wiki/TargetedGem)[]
   * The targeted gems that will be executed when the action is run.
 
 *Starred terms are still in development
