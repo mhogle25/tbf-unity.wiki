@@ -17,8 +17,8 @@ Items are a type of Entity. Below are the fields of an Item, grouped hereditaril
   * The alignment of the item is used for Combat AI calculations. It describes how offensive or defensive this item is.
 * "consumable" - Type: Boolean
   * If this is set to false, the item will not be consumed when used.
-* "onUse" - Type: GameAction
-  * The On-Use Event of the item. See GameAction for more information.
+* "onUse" - Type: TargetedGameAction
+  * The On-Use Event of the item. See TargetedGameAction for more information.
 ## JSON Schema
 ```
 {
@@ -46,7 +46,7 @@ Items are a type of Entity. Below are the fields of an Item, grouped hereditaril
     //If this is set to false, the item will not be consumed when used. Type: Boolean
     "consumeable":true,
     
-    //The On-Use Event of the item. Type: GameAction
+    //The On-Use Event of the item. Type: TargetedGameAction
     "onUse": 
     {
         "message":
