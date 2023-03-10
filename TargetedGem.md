@@ -1,4 +1,4 @@
-TargetedGem describes an object that encapsulates a Gem for the purposes of handling its targeting information.
+TargetedGem describes an object that encapsulates a [Gem](https://github.com/mhogle25/turnbasedengine/wiki/Gem) for the purposes of handling its targeting information.
 ## Fields
 * `"target"` - Type: [CharacterTarget](https://github.com/mhogle25/turnbasedengine/wiki/CharacterTarget)
   * The permitted targets of this object.
