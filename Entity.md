@@ -6,5 +6,5 @@ These are the fields that all entities contain in their JSON schemas.
   * The name of the entity.
 * "description" - Type: String
   * The description of the entity. This field has different uses depending on the entity type.
-* "auras" - Type: Aura[]
+* "auras" - Type: [Aura](https://github.com/mhogle25/turnbasedengine/wiki/Aura)[]
   * The auras of this entity. See [Aura](https://github.com/mhogle25/turnbasedengine/wiki/Aura) for more information.
