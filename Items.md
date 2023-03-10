@@ -21,7 +21,6 @@ Items are a type of entity. Below are the fields of an item, grouped hereditaril
 ## JSON Schema
 ```
 {
-    //ENTITY
     //The name of the entity. Type: String
     "name":"Fireball",
 
@@ -35,7 +34,6 @@ Items are a type of entity. Below are the fields of an item, grouped hereditaril
         "Psychic"
     ],
 
-    //ITEM
     //The ID of the item's sprites. Type: String
     "spriteID":"fireball_01", 
 
