@@ -5,7 +5,7 @@ Items are a type of entity. Below are the fields of an item, grouped hereditaril
 * `"name"` - Type: String!
   * The name of the entity.
 * `"description"` - Type: String!
-  * The description of the entity is used for menus.
+  * The description of an item is used for menus.
 * `"auras"` - Type: [Aura](https://github.com/mhogle25/turnbasedengine/wiki/Aura)[], `[ ]`
   * The auras of this entity. See [Aura](https://github.com/mhogle25/turnbasedengine/wiki/Aura) for more information
 
