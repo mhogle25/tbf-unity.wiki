@@ -1,4 +1,4 @@
-An item is a Utility Entity that characters can utilize in battle and the overworld*.
+An item is a Utility [Entity](https://github.com/mhogle25/turnbasedengine/wiki/Entity) that characters can utilize in battle and the overworld*.
 ## Fields
 Items are a type of Entity. Below are the fields of an Item, grouped hereditarily.
 ### Entity Fields
