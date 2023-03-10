@@ -2,9 +2,9 @@ An Entity is an abstract object that can be loaded into the game through JSON da
 
 ## Fields
 These are the fields that all entities contain in their JSON schemas.
-* "name" - Type: String
+* `"name"` - Type: String
   * The name of the entity.
-* "description" - Type: String
+* `"description"` - Type: String
   * The description of the entity. This field has different uses depending on the entity type.
-* "auras" - Type: [Aura](https://github.com/mhogle25/turnbasedengine/wiki/Aura)[]
+* `"auras"` - Type: [Aura](https://github.com/mhogle25/turnbasedengine/wiki/Aura)[]
   * The auras of this entity. See [Aura](https://github.com/mhogle25/turnbasedengine/wiki/Aura) for more information.
