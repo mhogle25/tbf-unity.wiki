@@ -1,0 +1,64 @@
+# Items
+An item is a Utility Entity that characters can utilize in battle and the overworld*.
+## Fields
+Items are a type of Entity. Below are the fields of an Item, grouped hereditarily.
+### Entity Fields
+#### "name" - Type: String
+The name of the entity.
+#### "description" - Type: String
+The description of this entity is used for menus.
+#### "auras" - Type: Aura[]
+The auras of this entity. See Aura for more information
+### Item Fields
+#### "spriteID" - Type: String
+The Sprite ID determines the sprite family of this item.
+#### "alignment" - Type: CombatAlignment
+The alignment of the item is used for Combat AI calculations. It describes how offensive or defensive this item is.
+#### "consumable" - Type: Boolean
+If this is set to false, the item will not be consumed when used.
+#### "onUse" - Type: TargetedGem
+The On-Use Event of the item. See TargetedGem for more information.
+## JSON Schema
+```
+{
+    //ENTITY
+    //The name of the entity. Type: String
+    "name":"Fireball",
+
+    //The description of this entity is used for menus. Type: String
+    "description":"A small fireball that damages a single opponent and has a chance to set them on fire.",
+
+    //The auras of this entity. Type: Aura
+    "auras":
+    [
+        "Fire",
+        "Psychic"
+    ],
+
+    //ITEM
+    //The ID of the item's sprites. Type: String
+    "spriteID":"fireball_01", 
+
+    //The Combat Alignment of the item. Type: CombatAlignment
+    "alignment":"Offense",
+
+    //If this is set to false, the item will not be consumed when used. Type: Boolean
+    "consumeable":true,
+    
+    //The On-Use Event of the item. Type: TargetedGem
+    "onUse": 
+    {
+        "message":
+        [
+            "[I:0] cast Fireball.[E]"
+        ],
+        "targetedGems": 
+        [
+            {
+                "target":"Opponent",
+                "gemID":"gm_burning_01"
+            }
+        ]
+    }
+}
+```
