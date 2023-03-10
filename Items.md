@@ -41,7 +41,7 @@ Items are a type of entity. Below are the fields of an item, grouped hereditaril
     "alignment":"Offense",
 
     //If this is set to false, the item will not be consumed when used. Type: Boolean
-    "consumeable":true,
+    "consumable":true,
     
     //The On-Use Event of the item. Type: TargetedGameAction
     "onUse": 
