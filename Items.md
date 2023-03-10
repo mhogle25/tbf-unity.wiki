@@ -21,29 +21,16 @@ Items are a type of entity. Below are the fields of an item, grouped hereditaril
 ## JSON Schema
 ```
 {
-    //The name of the entity. Type: String
     "name":"Fireball",
-
-    //The description of this entity is used for menus. Type: String
     "description":"A small fireball that damages a single opponent and has a chance to set them on fire.",
-
-    //The auras of this entity. Type: Aura
     "auras":
     [
         "Fire",
         "Psychic"
     ],
-
-    //The ID of the item's sprites. Type: String
     "spriteID":"fireball_01", 
-
-    //The Combat Alignment of the item. Type: CombatAlignment
     "alignment":"Offense",
-
-    //If this is set to false, the item will not be consumed when used. Type: Boolean
     "consumable":true,
-    
-    //The On-Use Event of the item. Type: TargetedGameAction
     "onUse": 
     {
         "message":
