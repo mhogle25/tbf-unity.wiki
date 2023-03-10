@@ -3,21 +3,22 @@ An item is a Utility Entity that characters can utilize in battle and the overwo
 ## Fields
 Items are a type of Entity. Below are the fields of an Item, grouped hereditarily.
 ### Entity Fields
-#### "name" - Type: String
-The name of the entity.
-#### "description" - Type: String
-The description of this entity is used for menus.
-#### "auras" - Type: Aura[]
-The auras of this entity. See Aura for more information
+* "name" - Type: String
+  * The name of the entity.
+* "description" - Type: String
+  * The description of this entity is used for menus.
+* "auras" - Type: Aura[]
+  * The auras of this entity. See Aura for more information
+
 ### Item Fields
-#### "spriteID" - Type: String
-The Sprite ID determines the sprite family of this item.
-#### "alignment" - Type: CombatAlignment
-The alignment of the item is used for Combat AI calculations. It describes how offensive or defensive this item is.
-#### "consumable" - Type: Boolean
-If this is set to false, the item will not be consumed when used.
-#### "onUse" - Type: TargetedGem
-The On-Use Event of the item. See TargetedGem for more information.
+* "spriteID" - Type: String
+  * The Sprite ID determines the sprite family of this item.
+* "alignment" - Type: CombatAlignment
+  * The alignment of the item is used for Combat AI calculations. It describes how offensive or defensive this item is.
+* "consumable" - Type: Boolean
+  * If this is set to false, the item will not be consumed when used.
+* "onUse" - Type: TargetedGem
+  * The On-Use Event of the item. See TargetedGem for more information.
 ## JSON Schema
 ```
 {
