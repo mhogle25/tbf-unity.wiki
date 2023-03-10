@@ -1,9 +1,9 @@
 TargetedGameAction is an object that describes a generic game action with a variety of targets that can be performed both in combat and the overworld*. More fields will be added as development progresses.
 
 ## Fields
-* "message" - Type: String[]
+* `"message"` - Type: String[]
   * The message that will be displayed when the action is run.
-* "targetedGems" - Type: TargetedGem[]
+* `"targetedGems"` - Type: TargetedGem[]
   * The targeted gems that will be executed when the action is run.
 
 *Starred terms are still in development
