@@ -1,8 +1,7 @@
 An Aura is an Enum that describes the psychic energy of an Entity. Auras are used throughout the game's systems, from Combat AI calculation to Entity management*. 
 
 ## Values
-"Generic"
-
+* "Generic"
 * "Fire"
 * "Ice"
 * "Poison"
