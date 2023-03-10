@@ -15,7 +15,7 @@ Items are a type of entity. Below are the fields of an item, grouped hereditaril
 * `"alignment"` - Type: [CombatAlignment](https://github.com/mhogle25/turnbasedengine/wiki/CombatAlignment), `"Neutral"`
   * The alignment of the item is used for combat AI calculations. It describes how offensive or defensive this item is.
 * `"consumable"` - Type: Boolean, `true`
-  * If this is set to false, the item will not be consumed when used.
+  * If this is set to `false`, the item will not be consumed when used.
 * `"onUse"` - Type: [TargetedGameAction](https://github.com/mhogle25/turnbasedengine/wiki/TargetedGameAction)!
   * The on-use event of the item. See [TargetedGameAction](https://github.com/mhogle25/turnbasedengine/wiki/TargetedGameAction) for more information.
 ## JSON Schema
