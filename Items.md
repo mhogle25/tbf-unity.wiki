@@ -5,14 +5,14 @@ Items are a type of Entity. Below are the fields of an Item, grouped hereditaril
 * "name" - Type: String
   * The name of the entity.
 * "description" - Type: String
-  * The description of this entity is used for menus.
-* "auras" - Type: Aura[]
-  * The auras of this entity. See Aura for more information
+  * The description of the entity is used for menus.
+* "auras" - Type: [Aura](https://github.com/mhogle25/turnbasedengine/wiki/Aura)[]
+  * The auras of this entity. See [Aura](https://github.com/mhogle25/turnbasedengine/wiki/Aura) for more information
 
 ### Item Fields
 * "spriteID" - Type: String
   * The Sprite ID determines the sprite family of this item.
-* "alignment" - Type: CombatAlignment
+* "alignment" - Type: [CombatAlignment](https://github.com/mhogle25/turnbasedengine/wiki/Combat-Alignment)
   * The alignment of the item is used for Combat AI calculations. It describes how offensive or defensive this item is.
 * "consumable" - Type: Boolean
   * If this is set to false, the item will not be consumed when used.
