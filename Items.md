@@ -11,7 +11,7 @@ Items are a type of entity. Below are the fields of an item, grouped hereditaril
 
 ### Item Fields
 * `"spriteID"` - Type: String
-  * The sprite ID determines the sprite family of this item.
+  * The sprite ID determines the [sprite family](https://github.com/mhogle25/turnbasedengine/wiki/Utility-Entity-Sprite-Families) of this item.
 * `"alignment"` - Type: [CombatAlignment](https://github.com/mhogle25/turnbasedengine/wiki/CombatAlignment)
   * The alignment of the item is used for combat AI calculations. It describes how offensive or defensive this item is.
 * `"consumable"` - Type: Boolean
