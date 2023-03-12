@@ -1,4 +1,4 @@
-An Entity is an abstract object that can be loaded into the game through JSON data files. Currently there are 6 types of entities: Characters, Equipments, [Items](https://github.com/mhogle25/turnbasedengine/wiki/Items), Gems, Jobs, and StatusEffects. 
+An Entity is an abstract object that can be loaded into the game through JSON data files. Currently there are 6 types of entities: Characters, Equipments, [Items](https://github.com/mhogle25/turnbasedengine/wiki/Item), Gems, Jobs, and StatusEffects. 
 
 ## Fields
 These are the fields that all entities contain in their JSON schemas.
