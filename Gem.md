@@ -16,7 +16,7 @@ Gems are a type of entity. Below are the fields of an item, grouped hereditarily
 * `"alignment"` - Type: [CombatAlignment](https://github.com/mhogle25/turnbasedengine/wiki/CombatAlignment), `"Neutral"`
   * The alignment of the item is used for combat AI calculations. It describes how offensive or defensive this gem is.
 #### Numeric Action Fields
-These fields are actions that the gem will perform when used. All numeric calculations will result in a value that is at least 1.
+These fields are actions that the gem will perform when used. Numeric calculations will always result in a value that is at least 1 (if the result of the calculation is 0 or less, it will become 1).
 * `"damage"` - Type: [NumericProperty](https://github.com/mhogle25/turnbasedengine/wiki/Gem/#NumericProperty), `null`
   * How much damage this gem will deal to a character when used. Damage is reduced by the target character's Defense and has a chance to be treated as `"criticalDamage"`, determined by the source character's [Job](https://github.com/mhogle25/turnbasedengine/wiki/Job).
 * `"directDamage"` - Type: [NumericProperty](https://github.com/mhogle25/turnbasedengine/wiki/Gem/#NumericProperty), `null`
