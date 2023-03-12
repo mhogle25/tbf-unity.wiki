@@ -1,1 +1,40 @@
-UNDER CONSTRUCTION
+#Gems
+A Gem is a Utility [Entity](https://github.com/mhogle25/turnbasedengine/wiki/Entity) that can be used by a [GameAction](https://github.com/mhogle25/turnbasedengine/wiki/GameAction). Its performs mutations to the data of a [Character](https://github.com/mhogle25/turnbasedengine/wiki/Character).
+## Fields
+Gems are a type of entity. Below are the fields of an item, grouped hereditarily.
+### Entity Fields
+* `"name"` - Type: String!
+  * The name of the entity.
+* `"description"` - Type: String!
+  * The description of a gem is used for menus.
+* `"auras"` - Type: [Aura](https://github.com/mhogle25/turnbasedengine/wiki/Aura)[], `[ ]`
+  * The auras of this entity. See [Aura](https://github.com/mhogle25/turnbasedengine/wiki/Aura) for more information
+
+### Gem Fields
+* `"spriteID"` - Type: String!
+  * The sprite ID determines the [sprite family](https://github.com/mhogle25/turnbasedengine/wiki/Utility-Entity-Sprite-Families) of this gem.
+* `"alignment"` - Type: [CombatAlignment](https://github.com/mhogle25/turnbasedengine/wiki/CombatAlignment), `"Neutral"`
+  * The alignment of the item is used for combat AI calculations. It describes how offensive or defensive this gem is.
+## Numeric Action Fields
+These fields are actions that the gem will perform when used. All numeric calculations will result in a value that is at least 1.
+* `"damage"` - Type: NumericProperty, `null`
+  * How much damage this gem will deal to a character when used. Damage is reduced by the target character's Defense and has a chance to be treated as `"criticalDamage"`, determined by the source character's [Job](https://github.com/mhogle25/turnbasedengine/wiki/Job).
+* `"directDamage"` - Type: NumericProperty, `null`
+  * How much direct damage this gem will deal to a character when used. Direct damage ignores the target character's Defense and has a chance to be treated as `"criticalDamage"`, determined by the source character's Job.
+* `"criticalDamage"` - Type: NumericProperty, `null`
+  * How much critical damage this gem will deal to a character when used. Direct damage ignores the target character's Defense and has a chance to be treated as `"criticalDamage"`, determined by the source character's Job.
+* `"criticalDamage"` - Type: NumericProperty, `null`
+  * How much critical damage this gem will deal to a character when used. Direct damage ignores the target character's Defense and has a chance to be treated as `"criticalDamage"`, determined by the source character's Job.
+* `"psychicDamage"` - Type: NumericProperty, `null`
+  * How much psychic damage this gem will deal to a character when used. Psychic damage is reduced by the target character's Focus and has a chance to be treated as `"criticalDamage"`, determined by the source character's Job.
+* `"heal"` - Type: NumericProperty, `null`
+  * How much health this gem will restore to a character when used.
+
+# Numeric Property
+
+## JSON Schema
+```
+
+```
+
+*Starred terms are still in development
