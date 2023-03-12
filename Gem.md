@@ -35,8 +35,6 @@ These fields are actions that the gem will perform when used. All numeric calcul
   * How much the `"constitution"` field of the target character will be increased when the gem is used.
 * `"enduranceUp"` - Type: [NumericProperty](https://github.com/mhogle25/turnbasedengine/wiki/Gem/#NumericProperty), `null`
   * How much the `"endurance"` field of the target character will be increased when the gem is used.
-* `"enduranceUp"` - Type: [NumericProperty](https://github.com/mhogle25/turnbasedengine/wiki/Gem/#NumericProperty), `null`
-  * How much the `"endurance"` field of the target character will be increased when the gem is used.
 * `"swiftnessUp"` - Type: [NumericProperty](https://github.com/mhogle25/turnbasedengine/wiki/Gem/#NumericProperty), `null`
   * How much the `"swiftness"` field of the target character will be increased when the gem is used.
 * `"strengthUp"` - Type: [NumericProperty](https://github.com/mhogle25/turnbasedengine/wiki/Gem/#NumericProperty), `null`
