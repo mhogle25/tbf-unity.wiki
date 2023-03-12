@@ -51,11 +51,11 @@ These fields are actions that the gem will perform when used. All numeric calcul
   * How much the `"fortune"` field of the target character will be increased when the gem is used.
 ### Miscellaneous Action Fields
 * `"resetHealth"` - Type: Boolean, `false`
-  * If this property is true, the target character's Health will be set to their MaxHealth.
+  * If this property is true, the target character's Health will be set to their MaxHealth when this gem is used.
 * `"resetStamina"` - Type: Boolean, `false`
-  * If this property is true, the target character's Stamina will be set to their MaxStamina.
+  * If this property is true, the target character's Stamina will be set to their MaxStamina when this gem is used.
 * `"statusEffect"` - Type: [StatusEffectProperty](https://github.com/mhogle25/turnbasedengine/wiki/Gem/#StatusEffectProperty), `null`
-  * The referenced [StatusEffect](https://github.com/mhogle25/turnbasedengine/wiki/StatusEffect) will be applied to the target character. This action has a chance to fail.
+  * The referenced [StatusEffect](https://github.com/mhogle25/turnbasedengine/wiki/StatusEffect) will be applied to the target character when this gem is used. This action has a chance to fail.
 
 # NumericProperty
 
