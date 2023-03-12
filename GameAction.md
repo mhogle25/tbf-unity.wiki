@@ -1,4 +1,4 @@
-GameAction is an object that describes a generic game action that can be performed by a [Character](https://github.com/mhogle25/turnbasedengine/wiki/Character) both in combat and the overworld*. More fields will be added as development progresses.
+GameAction is an abstract object that describes a generic game action that can be performed by a [Character](https://github.com/mhogle25/turnbasedengine/wiki/Character) both in combat and the overworld*. There are currently 2 types of GameActions: [TargetedGameAction](https://github.com/mhogle25/turnbasedengine/wiki/TargetedGameAction) and [UntargetedGameAction](https://github.com/mhogle25/turnbasedengine/wiki/UntargetedGameAction). More fields will be added as development progresses.
 
 ## Fields
 * `"message"` - Type: [DialogScript](https://github.com/mhogle25/turnbasedengine/wiki/DialogScript)[]!
