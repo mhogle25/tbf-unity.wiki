@@ -15,7 +15,7 @@ Gems are a type of entity. Below are the fields of an item, grouped hereditarily
   * The sprite ID determines the [sprite family](https://github.com/mhogle25/turnbasedengine/wiki/Utility-Entity-Sprite-Families) of this gem.
 * `"alignment"` - Type: [CombatAlignment](https://github.com/mhogle25/turnbasedengine/wiki/CombatAlignment), `"Neutral"`
   * The alignment of the item is used for combat AI calculations. It describes how offensive or defensive this gem is.
-### Numeric Action Fields
+#### Numeric Action Fields
 These fields are actions that the gem will perform when used. All numeric calculations will result in a value that is at least 1.
 * `"damage"` - Type: [NumericProperty](https://github.com/mhogle25/turnbasedengine/wiki/Gem/#NumericProperty), `null`
   * How much damage this gem will deal to a character when used. Damage is reduced by the target character's Defense and has a chance to be treated as `"criticalDamage"`, determined by the source character's [Job](https://github.com/mhogle25/turnbasedengine/wiki/Job).
@@ -49,7 +49,7 @@ These fields are actions that the gem will perform when used. All numeric calcul
   * How much the `"will"` field of the target character will be increased when the gem is used.
 * `"fortuneUp"` - Type: [NumericProperty](https://github.com/mhogle25/turnbasedengine/wiki/Gem/#NumericProperty), `null`
   * How much the `"fortune"` field of the target character will be increased when the gem is used.
-### Miscellaneous Action Fields
+#### Miscellaneous Action Fields
 * `"resetHealth"` - Type: Boolean, `false`
   * If this property is true, the target character's Health will be set to their MaxHealth when this gem is used.
 * `"resetStamina"` - Type: Boolean, `false`
