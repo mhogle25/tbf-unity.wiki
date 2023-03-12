@@ -15,22 +15,37 @@ Gems are a type of entity. Below are the fields of an item, grouped hereditarily
   * The sprite ID determines the [sprite family](https://github.com/mhogle25/turnbasedengine/wiki/Utility-Entity-Sprite-Families) of this gem.
 * `"alignment"` - Type: [CombatAlignment](https://github.com/mhogle25/turnbasedengine/wiki/CombatAlignment), `"Neutral"`
   * The alignment of the item is used for combat AI calculations. It describes how offensive or defensive this gem is.
-## Numeric Action Fields
+### Numeric Action Fields
 These fields are actions that the gem will perform when used. All numeric calculations will result in a value that is at least 1.
-* `"damage"` - Type: [NumericProperty](https://github.com/mhogle25/turnbasedengine/wiki/Gem/#numeric-property), `null`
+* `"damage"` - Type: [NumericProperty](https://github.com/mhogle25/turnbasedengine/wiki/Gem/#NumericProperty), `null`
   * How much damage this gem will deal to a character when used. Damage is reduced by the target character's Defense and has a chance to be treated as `"criticalDamage"`, determined by the source character's [Job](https://github.com/mhogle25/turnbasedengine/wiki/Job).
-* `"directDamage"` - Type: [NumericProperty](https://github.com/mhogle25/turnbasedengine/wiki/Gem/#numeric-property), `null`
+* `"directDamage"` - Type: [NumericProperty](https://github.com/mhogle25/turnbasedengine/wiki/Gem/#NumericProperty), `null`
   * How much direct damage this gem will deal to a character when used. Direct damage ignores the target character's Defense and has a chance to be treated as `"criticalDamage"`, determined by the source character's Job.
-* `"criticalDamage"` - Type: [NumericProperty](https://github.com/mhogle25/turnbasedengine/wiki/Gem/#numeric-property), `null`
+* `"criticalDamage"` - Type: [NumericProperty](https://github.com/mhogle25/turnbasedengine/wiki/Gem/#NumericProperty), `null`
   * How much critical damage this gem will deal to a character when used. Direct damage ignores the target character's Defense and has a chance to be treated as `"criticalDamage"`, determined by the source character's Job.
-* `"criticalDamage"` - Type: [NumericProperty](https://github.com/mhogle25/turnbasedengine/wiki/Gem/#numeric-property), `null`
+* `"criticalDamage"` - Type: [NumericProperty](https://github.com/mhogle25/turnbasedengine/wiki/Gem/#NumericProperty), `null`
   * How much critical damage this gem will deal to a character when used. Direct damage ignores the target character's Defense and has a chance to be treated as `"criticalDamage"`, determined by the source character's Job.
-* `"psychicDamage"` - Type: [NumericProperty](https://github.com/mhogle25/turnbasedengine/wiki/Gem/#numeric-property), `null`
+* `"psychicDamage"` - Type: [NumericProperty](https://github.com/mhogle25/turnbasedengine/wiki/Gem/#numericProperty), `null`
   * How much psychic damage this gem will deal to a character when used. Psychic damage is reduced by the target character's Focus and has a chance to be treated as `"criticalDamage"`, determined by the source character's Job.
-* `"heal"` - Type: [NumericProperty](https://github.com/mhogle25/turnbasedengine/wiki/Gem/#numeric-property), `null`
-  * How much health this gem will restore to a character when used.
+* `"heal"` - Type: [NumericProperty](https://github.com/mhogle25/turnbasedengine/wiki/Gem/#NumericProperty), `null`
+  * How much Health this gem will restore to a character when used.
+* `"recover"` - Type: [NumericProperty](https://github.com/mhogle25/turnbasedengine/wiki/Gem/#NumericProperty), `null`
+  * How much stamina this gem will restore to a character when used.
+* `"exert"` - Type: [NumericProperty](https://github.com/mhogle25/turnbasedengine/wiki/Gem/#NumericProperty), `null`
+  * How much the target character's Stamina will be reduced when this gem is used.
+### Miscellaneous Action Fields
+* `"resetHealth"` - Type: Boolean, `false`
+  * If this property is true, the target character's Health will be set to their MaxHealth.
+* `"resetStamina"` - Type: Boolean, `false`
+  * If this property is true, the target character's Stamina will be set to their MaxStamina.
+* `"statusEffect"` - Type: [StatusEffectProperty](https://github.com/mhogle25/turnbasedengine/wiki/Gem/#statusEffectProperty), `null`
+  * The referenced [StatusEffect](https://github.com/mhogle25/turnbasedengine/wiki/StatusEffect) will be applied to the target character. This action has a chance to fail.
 
-# Numeric Property
+
+
+# NumericProperty
+
+# StatusEffectProperty
 
 ## JSON Schema
 ```
