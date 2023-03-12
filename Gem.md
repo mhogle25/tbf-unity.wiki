@@ -63,5 +63,3 @@ These fields are actions that the gem will perform when used. All numeric calcul
 ```
 
 ```
-
-*Starred terms are still in development
