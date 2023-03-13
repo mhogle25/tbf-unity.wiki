@@ -66,6 +66,7 @@ These fields are actions that the gem will perform when used. Numeric calculatio
     {
         "number":
         {
+            "expression":"| 1 3"
             "value":3
         },
         "modifiers":
