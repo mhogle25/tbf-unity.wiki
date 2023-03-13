@@ -1,3 +1,3 @@
 A SuccessRate is an integer type that represents a percent value (an integer between `0` and `100`). This type is commonly used throughout the game to calculate success rates of actions. A SuccessRate uses a random calculation, which is influenced by a source character's Luck.
 
-Under the hood, a SuccessRate is just an integer, so it can be set to values below 0 or above 100. Any SuccessRate with a value of `100` or greater will always succeed. Any SuccessRate with a value of `0` or less will always fail.
+Under the hood, a SuccessRate is just an integer, so it can be set to values below `0` or above `100`. Any SuccessRate with a value of `100` or greater will always succeed. Any SuccessRate with a value of `0` or less will always fail.
