@@ -54,19 +54,6 @@ These fields are actions that the gem will perform when used. Numeric calculatio
   * If this property is true, the target character's Stamina will be set to their MaxStamina when this gem is used.
 * `"statusEffect"` - Type: [StatusEffectProperty](https://github.com/mhogle25/turnbasedengine/wiki/Gem/#StatusEffectProperty), `null`
   * The referenced [StatusEffect](https://github.com/mhogle25/turnbasedengine/wiki/StatusEffect) will be applied to the target character when this gem is used. This action has a chance to fail.
-
-# NumericProperty
-## Fields
-* `"number"` - Type: [NumRandInt](https://github.com/mhogle25/turnbasedengine/wiki/NumRandInt)!
-  * The base numeric value of the property. See [NumRandInt](https://github.com/mhogle25/turnbasedengine/wiki/NumRandInt) for more details.
-* `"modifiers"` - Type: [CharacterStatsProperty](https://github.com/mhogle25/turnbasedengine/wiki/CharacterStatsProperty), `[ ]`
-  * These values refer to the source character's [Stats Properties](https://github.com/mhogle25/turnbasedengine/wiki/Character/#Stats-Properties) which are added to the resulting value of the numeric property if listed.
-# StatusEffectProperty
-## Fields
-* `"id"` - Type: String!
-  * The ID of the status effect
-* `"successRate"` - Type: [SuccessRate](https://github.com/mhogle25/turnbasedengine/wiki/SuccessRate), `100`
-  * The percent chance this action has to succeed when used. This value is additionally affected by the source character's Luck.
 ## JSON Example
 ```
 {
@@ -88,3 +75,15 @@ These fields are actions that the gem will perform when used. Numeric calculatio
     }
 }
 ```
+# NumericProperty
+## Fields
+* `"number"` - Type: [NumRandInt](https://github.com/mhogle25/turnbasedengine/wiki/NumRandInt)!
+  * The base numeric value of the property. See [NumRandInt](https://github.com/mhogle25/turnbasedengine/wiki/NumRandInt) for more details.
+* `"modifiers"` - Type: [CharacterStatsProperty](https://github.com/mhogle25/turnbasedengine/wiki/CharacterStatsProperty), `[ ]`
+  * These values refer to the source character's [Stats Properties](https://github.com/mhogle25/turnbasedengine/wiki/Character/#Stats-Properties) which are added to the resulting value of the numeric property if listed.
+# StatusEffectProperty
+## Fields
+* `"id"` - Type: String!
+  * The ID of the status effect
+* `"successRate"` - Type: [SuccessRate](https://github.com/mhogle25/turnbasedengine/wiki/SuccessRate), `100`
+  * The percent chance this action has to succeed when used. This value is additionally affected by the source character's Luck.
