@@ -15,6 +15,8 @@ Gems are a type of entity. Below are the fields of an item, grouped hereditarily
   * The sprite ID determines the [sprite family](https://github.com/mhogle25/turnbasedengine/wiki/Utility-Entity-Sprite-Families) of this gem.
 * `"alignment"` - Type: [CombatAlignment](https://github.com/mhogle25/turnbasedengine/wiki/CombatAlignment), `"Neutral"`
   * The alignment of the item is used for combat AI calculations. It describes how offensive or defensive this gem is.
+* `"successRate"` - Type: [Percentage](https://github.com/mhogle25/turnbasedengine/wiki/Percentage), `100`
+  * The percent chance this gem has to succeed when used. This value is additionally affected by the source character's Luck.
 #### Numeric Action Fields
 These fields are actions that the gem will perform when used. Numeric calculations will always result in a value that is at least 1 (if the result of the calculation is 0 or less, it will become 1).
 * `"damage"` - Type: [NumericProperty](https://github.com/mhogle25/turnbasedengine/wiki/Gem/#NumericProperty), `null`
@@ -54,9 +56,15 @@ These fields are actions that the gem will perform when used. Numeric calculatio
   * The referenced [StatusEffect](https://github.com/mhogle25/turnbasedengine/wiki/StatusEffect) will be applied to the target character when this gem is used. This action has a chance to fail.
 
 # NumericProperty
-
+* `"number"` - Type: [NumRandInt](https://github.com/mhogle25/turnbasedengine/wiki/NumRandInt)!
+  * The base numeric value of the property. See [NumRandInt](https://github.com/mhogle25/turnbasedengine/wiki/NumRandInt) for more details.
+* `"modifiers"` - Type: [CharacterStatsProperty](https://github.com/mhogle25/turnbasedengine/wiki/CharacterStatsProperty), `[ ]`
+  * These values refer to the source character's [Stats Properties](https://github.com/mhogle25/turnbasedengine/wiki/Character/#stats-properties) which are added to the resulting value of the numeric property if listed.
 # StatusEffectProperty
-
+* `"id"` - Type: String!
+  * The ID of the status effect
+* `"successRate"` - Type: [Percentage](https://github.com/mhogle25/turnbasedengine/wiki/Percentage), `100`
+  * The percent chance this action has to succeed when used. This value is additionally affected by the source character's Luck.
 ## JSON Schema
 ```
 
