@@ -14,7 +14,7 @@ Gems are a type of entity. Below are the fields of an item, grouped hereditarily
 * `"spriteID"` - Type: String!
   * The sprite ID determines the [sprite family](https://github.com/mhogle25/turnbasedengine/wiki/Utility-Entity-Sprite-Families) of this gem.
 * `"alignment"` - Type: [CombatAlignment](https://github.com/mhogle25/turnbasedengine/wiki/CombatAlignment), `"Neutral"`
-  * The alignment of the item is used for combat AI calculations. It describes how offensive or defensive this gem is.
+  * The alignment of the gem is used for combat AI calculations. It describes how offensive or defensive this gem is.
 * `"successRate"` - Type: [SuccessRate](https://github.com/mhogle25/turnbasedengine/wiki/SuccessRate), `100`
   * The percent chance this gem has to succeed when used. This value is additionally affected by the source character's Luck.
 #### Numeric Action Fields
@@ -69,5 +69,22 @@ These fields are actions that the gem will perform when used. Numeric calculatio
   * The percent chance this action has to succeed when used. This value is additionally affected by the source character's Luck.
 ## JSON Example
 ```
-
+{
+    "auras": 
+    [
+        "Generic"
+    ],
+    "alignment":"Offense",
+    "damage":
+    {
+        "number":
+        {
+            "value":3
+        },
+        "modifiers":
+        [
+            "Attack"
+        ]
+    }
+}
 ```
