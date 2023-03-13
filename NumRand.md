@@ -19,3 +19,13 @@ NumRandLang is a syntax for mathematical expressions designed for generating ran
   * This operator will return the difference between its 2 arguments.
 * `*`: Multiplication operator
   * This operator will return the product of its 2 arguments. This operator can be used to divide by passing a floating point number as one of its arguments.
+
+## Macros
+There are a few set defined macros that can be used in NumRandLang. These macros represent numerical values from the game's system.
+* `Speed`: This represents the Speed property of the source character of this expression.
+* `Attack`: This represents the Attack property of the source character of this expression.
+* `Defense`: This represents the Defense property of the source character of this expression.
+* `Focus`: This represents the Focus property of the source character of this expression.
+* `Luck`: This represents the Luck property of the source character of this expression.
+* `MaxHealth`: This represents the MaxHealth property of the source character of this expression.
+* `MaxStamina`: This represents the MaxStamina property of the source character of this expression.
