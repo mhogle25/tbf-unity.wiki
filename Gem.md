@@ -23,10 +23,10 @@ These fields are actions that the gem will perform when used. Numeric calculatio
   * How much damage this gem will deal to a character when used. Damage is reduced by the target character's Defense and has a chance to be treated as `"criticalDamage"`, determined by the source character's [Job](https://github.com/mhogle25/turnbasedengine/wiki/Job).
 * `"directDamage"` - Type: [NumericProperty](https://github.com/mhogle25/turnbasedengine/wiki/Gem/#NumericProperty), `null`
   * How much direct damage this gem will deal to a character when used. Direct damage ignores the target character's Defense and has a chance to be treated as `"criticalDamage"`, determined by the source character's Job.
-* `"criticalDamage"` - Type: [NumericProperty](https://github.com/mhogle25/turnbasedengine/wiki/Gem/#NumericProperty), `null`
-  * How much critical damage this gem will deal to a character when used. Critical damage ignores the target character's Defense and is multiplied by a value determined by the source character’s Job.
 * `"psychicDamage"` - Type: [NumericProperty](https://github.com/mhogle25/turnbasedengine/wiki/Gem/#NumericProperty), `null`
   * How much psychic damage this gem will deal to a character when used. Psychic damage is reduced by the target character's Focus and has a chance to be treated as `"criticalDamage"`, determined by the source character's Job.
+* `"criticalDamage"` - Type: [NumericProperty](https://github.com/mhogle25/turnbasedengine/wiki/Gem/#NumericProperty), `null`
+  * How much critical damage this gem will deal to a character when used. Critical damage ignores the target character's Defense and is multiplied by a value determined by the source character’s Job.
 * `"heal"` - Type: [NumericProperty](https://github.com/mhogle25/turnbasedengine/wiki/Gem/#NumericProperty), `null`
   * How much Health this gem will restore to a character when used.
 * `"recover"` - Type: [NumericProperty](https://github.com/mhogle25/turnbasedengine/wiki/Gem/#NumericProperty), `null`
