@@ -67,7 +67,7 @@ These fields are actions that the gem will perform when used. Numeric calculatio
   * The ID of the status effect
 * `"successRate"` - Type: [Percentage](https://github.com/mhogle25/turnbasedengine/wiki/Percentage), `100`
   * The percent chance this action has to succeed when used. This value is additionally affected by the source character's Luck.
-## JSON Schema
+## JSON Example
 ```
 
 ```
