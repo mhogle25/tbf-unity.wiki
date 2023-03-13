@@ -19,7 +19,7 @@ Items are a type of entity. Below are the fields of an item, grouped hereditaril
 * `"onUse"` - Type: [TargetedGameAction](https://github.com/mhogle25/turnbasedengine/wiki/TargetedGameAction), `null`
   * The on-use event of the item. See [TargetedGameAction](https://github.com/mhogle25/turnbasedengine/wiki/TargetedGameAction) for more information.
 
-## JSON Schema
+## JSON Example
 ```
 {
     "name":"Fireball",
