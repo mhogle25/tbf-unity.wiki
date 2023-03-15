@@ -18,7 +18,7 @@ NumRandLang is a syntax for mathematical expressions designed for generating ran
 * `-`: Subtraction operator
   * This operator will return the difference between its 2 arguments.
 * `*`: Multiplication operator
-  * This operator will return the product of its 2 arguments. This operator can be used to divide by passing a floating point number as one of its arguments.
+  * This operator will return the product of its 2 arguments. This operator can be used to divide by passing a floating point number as one of its arguments (ex. `* 5 0.5` is the same as 5 divided by 2).
 
 ## Macros
 There are a few set defined macros that can be used in NumRandLang. These macros represent numerical values from the game's system.
