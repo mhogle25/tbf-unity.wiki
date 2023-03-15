@@ -1,5 +1,5 @@
 # Gems
-A Gem is a Utility [Entity](https://github.com/mhogle25/turnbasedengine/wiki/Entity) that can be used by a [GameAction](https://github.com/mhogle25/turnbasedengine/wiki/GameAction). It performs mutations to the data of a [Character](https://github.com/mhogle25/turnbasedengine/wiki/Character).
+A Gem is a Utility [Entity](https://github.com/mhogle25/turnbasedengine/wiki/Entity) that can be used by a [GameAction](https://github.com/mhogle25/turnbasedengine/wiki/GameAction). It performs mutations on the data of a [Character](https://github.com/mhogle25/turnbasedengine/wiki/Character).
 ## Fields
 Gems are a type of entity. Below are the fields of an item, grouped hereditarily.
 ### Entity Fields
