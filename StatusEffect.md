@@ -5,7 +5,7 @@ Status effects are a type of entity. Below are the fields of a status effect, gr
 * `"name"` - Type: String!
   * The name of the entity.
 * `"description"` - Type: String!
-  * This string is the verb used by the game to describe how the status effect is used. For example, when a player is given a [`burning`](https://github.com/mhogle25/turnbasedengine/wiki/StatusEffect#json-example-burning) status effect, the system will ask the player: "Who would you like to attack?"..
+  * This string is the verb used by the game to describe how the status effect is used. For example, when a player is given a [`burning`](https://github.com/mhogle25/turnbasedengine/wiki/StatusEffect#json-example-burning) status effect, the system will say "Player was ignited with Burning."
 * `"auras"` - Type: [Aura](https://github.com/mhogle25/turnbasedengine/wiki/Aura)[], `[ ]`
   * The auras of this entity. See [Aura](https://github.com/mhogle25/turnbasedengine/wiki/Aura) for more information
 
