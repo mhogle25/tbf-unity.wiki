@@ -51,3 +51,5 @@ These fields are events that will trigger on the equipped character's turn (and 
     }
 }
 ```
+
+*Starred items are still in development
