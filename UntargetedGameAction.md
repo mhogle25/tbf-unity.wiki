@@ -1,4 +1,4 @@
-UntargetedGameAction is a type of [GameAction](https://github.com/mhogle25/turnbasedengine/wiki/GameAction) that describes a generic game action that can be performed by a [Character](https://github.com/mhogle25/turnbasedengine/wiki/Character) both in combat and the overworld*. It's target is always the same character as it's source. More fields will be added as development progresses.
+UntargetedGameAction is a type of [GameAction](https://github.com/mhogle25/turnbasedengine/wiki/GameAction) that describes a generic game action that can be performed by a [Character](https://github.com/mhogle25/turnbasedengine/wiki/Character) both in combat and the overworld*. Its target is always the same character as its source. More fields will be added as development progresses.
 
 ## Fields
 UnargetedGameAction is a type of GameAction. Below are the fields of an UnargetedGameAction, grouped hereditarily.
