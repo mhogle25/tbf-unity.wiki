@@ -1,8 +1,8 @@
 A StatusEffect is an [Entity](https://github.com/mhogle25/turnbasedengine/wiki/Entity) that can be applied to a [Character](https://github.com/mhogle25/turnbasedengine/wiki/Character). It adjusts a character's stats for as long as the status effect is applied. It also has the ability to perform [UntargetedGameActions](https://github.com/mhogle25/turnbasedengine/wiki/UntargetedGameAction) on the [Upkeep](https://github.com/mhogle25/turnbasedengine/wiki/Combat/#upkeep) and [EOT](https://github.com/mhogle25/turnbasedengine/wiki/Combat/#eot) events of combat (in the [overworld](https://github.com/mhogle25/turnbasedengine/wiki/Overworld), these events trigger simultaneously every [Tick](https://github.com/mhogle25/turnbasedengine/wiki/Overworld/#tick)*). 
 
-A status effect is removed from a character when it's `"duration"` runs out. Duration is decreased every turn of combat and every tick in the overworld. If a status effect starts with a duration that is below `0`, it will persist until removed by some external effect (like a [gem](https://github.com/mhogle25/turnbasedengine/wiki/gem)*).
+A StatusEffect is removed from a character when it's `"duration"` runs out. Duration is decreased every turn of combat and every tick in the overworld. If a status effect starts with a duration that is below `0`, it will persist until removed by some external effect (like a [Gem](https://github.com/mhogle25/turnbasedengine/wiki/Gem)*).
 ## Fields
-Gems are a type of entity. Below are the fields of an item, grouped hereditarily.
+StatusEffects are a type of entity. Below are the fields of a status effect, grouped hereditarily.
 ### Entity Fields
 * `"name"` - Type: String!
   * The name of the entity.
