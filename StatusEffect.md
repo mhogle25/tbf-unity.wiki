@@ -11,7 +11,7 @@ Status effects are a type of entity. Below are the fields of a status effect, gr
 
 ### Status Effect Fields
 * `"duration"` - Type: Integer, `-1`
-  * A status effect is removed from a character when it's `"duration"` runs out. Duration is decreased every turn of combat and every tick in the overworld. If a status effect starts with a duration that is below `0`, it will persist until removed by some external effect (like a [Gem](https://github.com/mhogle25/turnbasedengine/wiki/Gem)*).
+  * A status effect is removed from a character when its `"duration"` runs out. Duration is decreased every turn of combat and every tick in the overworld. If a status effect starts with a duration that is below `0`, it will persist until removed by some external effect (like a [Gem](https://github.com/mhogle25/turnbasedengine/wiki/Gem)*).
 * `"singleton"` - Type: Boolean, `false`
   * If this value is set to true, there can only be one instance of this status effect on a single character.
 #### Persistent Effect Modifiers
