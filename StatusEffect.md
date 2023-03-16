@@ -38,13 +38,6 @@ These fields are events that will trigger on the equipped character's turn (and 
     ],
     "duration":3,
     "singleton":true,
-    "speedModifier":0,
-    "attackModifier":0,
-    "defenseModifier":0,
-    "focusModifier":0,
-    "luckModifier":0,
-    "maxHealthModifier":0,
-    "maxStaminaModifier":0,
     "onEOT": 
     {
         "message":
