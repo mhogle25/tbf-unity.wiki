@@ -26,7 +26,9 @@ These fields all determine the amount a character's stats are changed while this
 #### Persistent Effect Events
 These fields are events that will trigger on the equipped character's turn (and in the overworld).
 * `"onUpkeep"` - Type: [UntargetedGameAction](https://github.com/mhogle25/turnbasedengine/wiki/UntargetedGameAction), `null`
+  * Triggers at the beginning of the turn
 * `"onEOT"`
+  * Triggers at the end of the turn
 ## JSON Example: `burning`
 ```
 {
