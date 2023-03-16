@@ -1,1 +1,1 @@
-UNDER CONSTRUCTION
+DialogScript is a string type with special properties. It is parsed and interpreted to be displayed in a dialog text box. 
