@@ -9,5 +9,6 @@ An Aura is an Enum that describes the psychic energy of an [Entity](https://gith
 * `"Evil"`
 * `"Chaos"`
 * `"Restoration"`
+* `"Nature"`
 
 *Starred terms are still in development
