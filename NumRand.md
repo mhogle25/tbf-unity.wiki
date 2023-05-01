@@ -11,7 +11,7 @@ NumRand is a string type that is parsed by the game and interpreted as a [NumRan
 NumRandLang is a syntax for mathematical expressions designed for generating random values. It takes heavy inspiration from [Polish mathematical notation's 'prefix notation'](https://en.wikipedia.org/wiki/Polish_notation), and is therefore recursively associative. NumRandLang is designed for calculating integer values, however floating point numbers may be used in an expression with the assumption that after each operation is executed, the operation will return the `Floor()` of its result.
 
 ## Operators
-* `|`: Range operator
+* `$`: Range operator
   * This operator will return a random integer within the range of its 2 arguments (argument 1 is inclusive while argument 2 is exclusive).
 * `+`: Addition operator
   * This operator will return the sum of its 2 arguments.
