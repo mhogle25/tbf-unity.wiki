@@ -12,8 +12,6 @@ Items are a type of entity. Below are the fields of an item, grouped hereditaril
 ### Item Fields
 * `"spriteID"` - Type: String!
   * The sprite ID determines the [sprite family](https://github.com/mhogle25/turnbasedengine/wiki/Utility-Entity-Sprite-Families) of this item.
-* `"alignment"` - Type: [CombatAlignment](https://github.com/mhogle25/turnbasedengine/wiki/CombatAlignment), `"Neutral"`
-  * The alignment of the item is used for combat AI calculations. It describes how offensive or defensive this item is.
 * `"consumable"` - Type: Boolean, `true`
   * If this is set to `false`, the item will not be consumed when used.
 * `"onUse"` - Type: [TargetedGameAction](https://github.com/mhogle25/turnbasedengine/wiki/TargetedGameAction), `null`
