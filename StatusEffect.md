@@ -10,6 +10,8 @@ Status effects are a type of entity. Below are the fields of a status effect, gr
   * The auras of this entity. See [Aura](https://github.com/mhogle25/turnbasedengine/wiki/Aura) for more information
 
 ### Status Effect Fields
+* `"alignment"` - Type: [CombatAlignment](https://github.com/mhogle25/turnbasedengine/wiki/CombatAlignment), `null`
+  * The alignment of the status effect is used for combat AI calculations. It describes how offensive or defensive this status effect is. By default, the combat alignment of a status effect will be calculated logically based on its modifier properties and events. This field acts as an override for that logic, allowing you to bypass that calculation and give a status effect a fixed alignment.
 * `"duration"` - Type: Integer, `-1`
   * A status effect is removed from a character when its `"duration"` runs out. Duration is decreased every turn of combat and every tick in the overworld. If a status effect starts with a duration that is below `0`, it will persist until removed by some external effect (like a [Gem](https://github.com/mhogle25/turnbasedengine/wiki/Gem)*).
 * `"singleton"` - Type: Boolean, `false`
